@@ -1,0 +1,56 @@
+header {
+  width: 100%;
+  height: 100px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+
+  .header__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &-logo {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+
+    &-content {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      .content__search {
+        color: $white;
+        font-size: 18px;
+      }
+
+      .hr {
+        width: 1px;
+        height: 18px;
+        background: #acacac;
+        border: none;
+      }
+
+     
+      button {
+        width: 104px;
+        height: 38px;
+        border-radius: 20px;
+        border: 2px solid $limegreen;
+        font-family: $imprima;
+        font-weight: 400;
+        font-size: 17.59px;
+        line-height: 100%;
+        color: $white;
+      }
+    }
+  }
+}
